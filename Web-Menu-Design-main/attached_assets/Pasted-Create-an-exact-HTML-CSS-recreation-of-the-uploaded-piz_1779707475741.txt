@@ -1,0 +1,170 @@
+Create an exact HTML/CSS recreation of the uploaded pizza menu poster.
+
+IMPORTANT:
+This is NOT a redesign.
+This is NOT inspiration.
+This must be a near 1:1 visual duplicate of the uploaded image.
+
+Main goal:
+Match the TYPOGRAPHY exactly — especially the fonts.
+
+The previous version got layout correct but font was wrong.
+This time prioritize FONT MATCHING before anything else.
+
+==================================================
+DESIGN STRUCTURE
+==================================================
+
+Build a restaurant menu poster with:
+
+- full width rectangular poster
+- left panel red background
+- right panel dark green background
+- menu items vertically stacked
+- bottom large decorative price text
+
+Canvas ratio similar to:
+800 × 560
+
+Left side:
+background-color: #e31212
+
+Right side:
+background-color: #0c6b37
+
+Text color:
+white
+
+==================================================
+MOST IMPORTANT — EXACT FONT MATCHING
+==================================================
+
+The large menu titles MUST visually match the reference image.
+
+Examples:
+HOT indian
+BBQ Steak
+Veggies Spremo
+Four Season
+The great camellia
+Hawaiian
+Chicken BBQ
+Chicken peri peri
+
+These titles use:
+
+VERY TALL
+CONDENSED
+NARROW
+POSTER STYLE
+HAND-PAINTED RESTAURANT MENU LOOK
+
+Use the closest possible font:
+
+FIRST CHOICE:
+"Bebas Neue"
+
+fallback:
+"Oswald"
+"Anton Narrow"
+"League Gothic"
+
+CSS:
+
+font-family: 'Bebas Neue', 'Oswald', sans-serif;
+font-weight: 400;
+letter-spacing: 1px;
+font-stretch: condensed;
+color: white;
+
+Font size:
+between 64px and 72px
+
+Line-height:
+0.95
+
+Spacing between title and description:
+tight
+
+Do NOT use bold rounded fonts.
+Do NOT use modern UI fonts.
+Do NOT use Poppins.
+Do NOT use Montserrat.
+
+The heading font must feel like a printed pizza poster.
+
+==================================================
+DESCRIPTION FONT
+==================================================
+
+Descriptions under each title should look handwritten/script exactly like reference.
+
+Examples:
+Green chilli, sweet corn tomatoes...
+Marinated beef...
+Beef sausage, pineapples...
+
+Use:
+
+font-family: 'Dancing Script', 'Pacifico', cursive;
+
+font-size: 22px–26px
+font-weight: 400
+color: white
+line-height: 1.4
+
+slightly italic handwritten style
+
+==================================================
+BOTTOM PRICE FONT
+==================================================
+
+Text:
+Small 9000 - Big 11000
+
+This must be decorative and elegant.
+
+Use:
+
+font-family: 'Lobster', cursive;
+
+font-size: 64px–72px
+
+white fill
+green outline
+subtle shadow
+
+Centered horizontally at bottom.
+
+==================================================
+IMPORT THESE GOOGLE FONTS
+==================================================
+
+Add:
+
+https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;500&family=Dancing+Script:wght@500&family=Lobster&display=swap
+
+==================================================
+STRICT VISUAL RULES
+==================================================
+
+Match exactly:
+
+- font appearance
+- font scale
+- white text
+- spacing between menu items
+- red left block
+- green right block
+- bottom decorative pricing
+- poster proportions
+- text alignment
+
+Do not redesign.
+Do not improve.
+Do not modernize.
+Do not change typography style.
+
+Think of this as rebuilding a scanned restaurant poster in code.
+
+The final result should look like someone copied the poster exactly from image into HTML/CSS.

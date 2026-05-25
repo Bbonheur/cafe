@@ -1,0 +1,131 @@
+Create a premium luxury restaurant/cafe website UI inspired directly by the uploaded PDF menu.
+
+IMPORTANT:
+I want the design to visually match the PDF as close as possible — around 95–100% similarity in aesthetic direction, layout rhythm, typography hierarchy, spacing, menu presentation and overall brand feeling.
+
+Do NOT redesign creatively into another style.
+Use the PDF as the exact visual reference.
+
+DESIGN STYLE:
+- elegant premium café visual identity
+- warm modern luxury
+- minimal but rich
+- cinematic food photography
+- clean editorial menu layout
+- sophisticated restaurant branding
+- soft beige / cream / coffee brown palette
+- white background sections
+- premium dark text
+- subtle gold accents
+- large image cards
+- stylish typography
+- spacious layout
+- expensive hotel restaurant feel
+
+COLOR PALETTE:
+Primary:
+#C49A6C (warm gold)
+#6F4E37 (coffee brown)
+#F8F3ED (cream)
+#FFFFFF
+#1F1F1F
+
+TYPOGRAPHY:
+Use elegant modern fonts:
+Headings:
+Playfair Display / Cormorant Garamond
+
+Body:
+Inter / Poppins
+
+STYLE DETAILS:
+- rounded image corners
+- soft shadows
+- premium hover animations
+- smooth scrolling
+- responsive on mobile/tablet/desktop
+- subtle transitions
+- luxury restaurant visual hierarchy
+
+WEBSITE STRUCTURE:
+
+1. HERO SECTION
+- fullscreen hero banner
+- background image of coffee or premium plated meal
+- dark overlay
+- restaurant name centered
+- tagline underneath
+- reservation/order button
+
+2. MENU CATEGORY NAVIGATION
+horizontal tabs:
+- Coffee
+- Tea
+- Breakfast
+- Meals
+- Burgers
+- Sandwiches
+- Salads
+- Soups
+- Desserts
+- Fresh Juices
+- Smoothies
+
+3. MENU GRID SECTION
+Each menu item card should contain:
+- food image
+- item name
+- short description
+- price aligned right
+- hover effect
+- luxury card layout
+
+4. FEATURED SPECIALS SECTION
+large promotional food cards like:
+Chef Special
+Today’s Signature Dish
+Popular Drinks
+
+5. ABOUT SECTION
+story of the restaurant
+premium café atmosphere
+
+6. GALLERY SECTION
+large masonry grid of food/drinks images
+
+7. CONTACT SECTION
+location
+phone numbers
+website
+opening hours
+
+8. FOOTER
+minimal luxury footer
+
+UX REQUIREMENTS:
+- responsive
+- animated category filtering
+- sticky navbar
+- smooth scroll
+- beautiful loading state
+- optimized performance
+- premium mobile experience
+
+VERY IMPORTANT:
+Use the uploaded PDF as strict visual reference.
+Replicate:
+- section proportions
+- spacing
+- typography hierarchy
+- menu organization
+- premium café feeling
+- luxury menu presentation style
+
+The result should feel like:
+high-end café website + digital interactive version of the PDF menu
+
+Output:
+production-ready frontend code
+clean reusable components
+modern responsive UI
+pixel-perfect layout
